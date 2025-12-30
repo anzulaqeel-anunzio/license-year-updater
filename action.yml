@@ -1,0 +1,26 @@
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
+
+name: 'License Year Updater'
+description: 'Updates the year in your LICENSE file.'
+author: 'Anzul Aqeel'
+inputs:
+  token:
+    description: 'GitHub Token'
+    required: true
+    default: '${{ github.token }}'
+  path:
+    description: 'Path to LICENSE file'
+    required: false
+    default: 'LICENSE'
+  commit_message:
+    description: 'Commit message'
+    required: false
+    default: 'Update license copyright year'
+runs:
+  using: 'node16'
+  main: 'index.js'
+branding:
+  icon: 'calendar'
+  color: 'green'
+
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
